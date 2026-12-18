@@ -1,8 +1,11 @@
 module github.com/yusuke0610/tendenko/server
 
-go 1.25.0
+go 1.26
 
-require github.com/coder/websocket v1.8.15
+require (
+	cloud.google.com/go/pubsub/v2 v2.7.0
+	github.com/coder/websocket v1.8.17
+)
 
 require (
 	cloud.google.com/go v0.123.0 // indirect
@@ -10,7 +13,6 @@ require (
 	cloud.google.com/go/auth/oauth2adapt v0.2.8 // indirect
 	cloud.google.com/go/compute/metadata v0.9.0 // indirect
 	cloud.google.com/go/iam v1.11.0 // indirect
-	cloud.google.com/go/pubsub/v2 v2.7.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/felixge/httpsnoop v1.0.4 // indirect
 	github.com/go-logr/logr v1.4.3 // indirect
